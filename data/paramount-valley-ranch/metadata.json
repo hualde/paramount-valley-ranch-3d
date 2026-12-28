@@ -1,0 +1,231 @@
+{
+ "property": {
+  "name": "Paramount Valley Ranch",
+  "acres": 12979.2,
+  "schoolLeaseAcres": 638,
+  "price": "$15,899,500",
+  "county": "Brown County, Nebraska",
+  "brokerage": "Lashley Land and Recreational Brokers",
+  "listingUrl": "https://lashleyland.com/nebraska-land-for-sale/12979-acres-brown-county-paramount-valley-ranch/",
+  "elevationRangeFt": [
+   2494,
+   2728
+  ],
+  "lakeAcres": 48,
+  "gisDeededAcres": 12913,
+  "parcelGisAcres": {
+   "north": 1757.1,
+   "east": 199.5,
+   "south": 10956.3,
+   "school": 639.3
+  },
+  "mappedTenureAcres": {
+   "deeded": 12922,
+   "schoolLease": 641
+  }
+ },
+ "origin": {
+  "lon": -99.7282,
+  "lat": 42.1983,
+  "mPerDegLon": 82593.10476210545,
+  "mPerDegLat": 111078.2918840292,
+  "baseElevationM": 760.1
+ },
+ "inner": {
+  "minE": -7392.0,
+  "maxE": 7392.0,
+  "minN": -8448.0,
+  "maxN": 8448.0,
+  "nx": 1233,
+  "nz": 1409,
+  "step": 12.0,
+  "minElevM": 747.3281860351562,
+  "maxElevM": 843.1197509765625
+ },
+ "outer": {
+  "minE": -48000.0,
+  "maxE": 48000.0,
+  "minN": -48000.0,
+  "maxN": 48000.0,
+  "nx": 1001,
+  "nz": 1001,
+  "step": 96.0,
+  "minElevM": 638.1376953125,
+  "maxElevM": 927.5924072265625,
+  "holeCol0": 423,
+  "holeCol1": 577,
+  "holeRow0": 412,
+  "holeRow1": 588
+ },
+ "blockSize": 2112.0,
+ "blocks": [
+  [
+   4,
+   4
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   5,
+   4
+  ],
+  [
+   5,
+   5
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   1,
+   1
+  ],
+  [
+   2,
+   1
+  ],
+  [
+   1,
+   6
+  ],
+  [
+   1,
+   7
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   3,
+   6
+  ]
+ ],
+ "chm": {
+  "nx": 1232,
+  "nz": 1408,
+  "maxHeightM": 25.5
+ },
+ "trees": {
+  "heightScale": 1.0,
+  "coreScale": 0.52,
+  "panoramaScale": 1.0
+ },
+ "stats": {
+  "treeCount": 25272,
+  "hydroSegments": 46,
+  "roadsCount": 232,
+  "buildingsCount": 79
+ },
+ "qualityAudit": {
+  "totalTrees": 25272,
+  "onRanchTrees": 2936,
+  "crownsDetected": 27749,
+  "easternRedcedar": 13059,
+  "shelterbeltHardwoods": 10468,
+  "cottonwood": 1745,
+  "willowAndPlum": 0,
+  "crownsTouchingRivers": 0,
+  "crownsTouchingCreeks": 0,
+  "crownsTouchingSeasonalWashes": 0,
+  "crownsTouchingPondsAndReservoirs": 0,
+  "crownsTouchingRoofs": 0,
+  "waterPolygonsChecked": 946,
+  "streamSegmentsChecked": 46,
+  "roofsChecked": 156
+ },
+ "anchors": {
+  "highPoint": [
+   -2032.0,
+   5240.0
+  ],
+  "headquarters": [
+   2385,
+   -2290
+  ],
+  "homestead": [
+   -3440,
+   6412
+  ],
+  "lake": [
+   3918,
+   -2917
+  ],
+  "river": [
+   -3335.0,
+   -7051.1
+  ],
+  "northMeadow": [
+   -2300,
+   6420
+  ],
+  "southMeadow": [
+   2900,
+   -1900
+  ],
+  "eastMeadow": [
+   1130,
+   1960
+  ],
+  "school": [
+   1420,
+   -1990
+  ],
+  "blowout": [
+   3740,
+   -5120
+  ],
+  "dunes": [
+   -900,
+   -4700
+  ],
+  "johnsonsCorner": [
+   -1009,
+   2010
+  ],
+  "ponds": [
+   {
+    "name": "Homestead pond",
+    "at": [
+     -3476,
+     6301
+    ]
+   },
+   {
+    "name": "Sandhills pond",
+    "at": [
+     -354,
+     -1409
+    ]
+   }
+  ],
+  "ainsworth": [
+   -11103,
+   39067
+  ],
+  "windmills": [
+   [
+    -973.6,
+    -4372.4
+   ],
+   [
+    -1616.0,
+    -5639.6
+   ]
+  ]
+ },
+ "sources": [
+  "USGS 3DEP 1 m lidar DEM (Nebraska statewide 2023)",
+  "USDA NAIP August 19, 2025",
+  "Lashley Land brochure legal description and ranch map",
+  "BLM CadNSDI survey sections",
+  "Meta / WRI canopy height v2",
+  "Copernicus Sentinel-2",
+  "USGS NHD, re-traced on lidar and photo",
+  "FEMA / ORNL USA Structures",
+  "OpenStreetMap"
+ ]
+}
